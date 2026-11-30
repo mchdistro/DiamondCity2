@@ -5,7 +5,7 @@
     "name": "다이아시티2",
     "description": "Minecraft 1.21.4 (Fabric v0.20.1)",
     "icon": "https://github.com/mchdistro/DiamondCity2/raw/main/server-icon.png",
-    "address": "localhost:25565",
+    "address": "luyan.n-e.kr",
     "discord": {
       "shortId": "<FILL IN OR REMOVE DISCORD OBJECT>",
       "largeImageText": "<FILL IN OR REMOVE DISCORD OBJECT>",
