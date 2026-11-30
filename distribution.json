@@ -1,0 +1,418 @@
+{
+  "version": "1.0.0",
+  "rss": "<LINK TO RSS FEED>",
+  "discord": {
+    "clientId": "<FILL IN OR REMOVE DISCORD OBJECT>",
+    "smallImageText": "<FILL IN OR REMOVE DISCORD OBJECT>",
+    "smallImageKey": "<FILL IN OR REMOVE DISCORD OBJECT>"
+  },
+  "servers": [
+    {
+      "id": "DiamondCity2-1.21.4",
+      "name": "다이아시티2",
+      "description": "Minecraft 1.21.4 (Fabric v0.20.1)",
+      "icon": "https://github.com/mchdistro/DiamondCity2/raw/main/server-icon.png",
+      "version": "1.0.0",
+      "address": "localhost:25565",
+      "minecraftVersion": "1.21.4",
+      "discord": {
+        "shortId": "<FILL IN OR REMOVE DISCORD OBJECT>",
+        "largeImageText": "<FILL IN OR REMOVE DISCORD OBJECT>",
+        "largeImageKey": "<FILL IN OR REMOVE DISCORD OBJECT>"
+      },
+      "mainServer": true,
+      "autoconnect": true,
+      "javaOptions": {
+        "supported": ">=21.0.0",
+        "suggestedMajor": 21,
+        "distribution": "TEMURIN",
+        "ram": {
+          "minimum": 4096,
+          "recommended": 8192
+        }
+      },
+      "modules": [
+        {
+          "id": "net.fabricmc:fabric-loader:0.20.1",
+          "name": "Fabric (fabric-loader)",
+          "type": "Fabric",
+          "artifact": {
+            "size": 1988880,
+            "MD5": "2e3dc8eebfde75fc8078c931090cd46f",
+            "url": "https://github.com/mchdistro/DiamondCity2/raw/main/repo/lib/net/fabricmc/fabric-loader/0.20.1/fabric-loader-0.20.1.jar"
+          },
+          "subModules": [
+            {
+              "id": "1.21.4-fabric-0.20.1",
+              "name": "Fabric (version.json)",
+              "type": "VersionManifest",
+              "artifact": {
+                "size": 2922,
+                "MD5": "d4b914c846c478d7c59bc71ee64691db",
+                "url": "https://github.com/mchdistro/DiamondCity2/raw/main/repo/versions/1.21.4-fabric-0.20.1/1.21.4-fabric-0.20.1.json"
+              }
+            },
+            {
+              "id": "org.ow2.asm:asm:9.10.1",
+              "name": "Fabric (asm)",
+              "type": "Library",
+              "artifact": {
+                "size": 126151,
+                "MD5": "9cb72080438acf27f2607002e1444a7b",
+                "url": "https://github.com/mchdistro/DiamondCity2/raw/main/repo/lib/org/ow2/asm/asm/9.10.1/asm-9.10.1.jar"
+              }
+            },
+            {
+              "id": "org.ow2.asm:asm-analysis:9.10.1",
+              "name": "Fabric (asm-analysis)",
+              "type": "Library",
+              "artifact": {
+                "size": 35140,
+                "MD5": "6dd9011ec87f65e4b2e14e938c4118e4",
+                "url": "https://github.com/mchdistro/DiamondCity2/raw/main/repo/lib/org/ow2/asm/asm-analysis/9.10.1/asm-analysis-9.10.1.jar"
+              }
+            },
+            {
+              "id": "org.ow2.asm:asm-commons:9.10.1",
+              "name": "Fabric (asm-commons)",
+              "type": "Library",
+              "artifact": {
+                "size": 74840,
+                "MD5": "8eee0b1bdd046baf472eb83dd5e6bb44",
+                "url": "https://github.com/mchdistro/DiamondCity2/raw/main/repo/lib/org/ow2/asm/asm-commons/9.10.1/asm-commons-9.10.1.jar"
+              }
+            },
+            {
+              "id": "org.ow2.asm:asm-tree:9.10.1",
+              "name": "Fabric (asm-tree)",
+              "type": "Library",
+              "artifact": {
+                "size": 51958,
+                "MD5": "62541e1dc62331408ef31317555bf4fa",
+                "url": "https://github.com/mchdistro/DiamondCity2/raw/main/repo/lib/org/ow2/asm/asm-tree/9.10.1/asm-tree-9.10.1.jar"
+              }
+            },
+            {
+              "id": "org.ow2.asm:asm-util:9.10.1",
+              "name": "Fabric (asm-util)",
+              "type": "Library",
+              "artifact": {
+                "size": 95628,
+                "MD5": "d0892ecb209867805e7d2418e5dc6c42",
+                "url": "https://github.com/mchdistro/DiamondCity2/raw/main/repo/lib/org/ow2/asm/asm-util/9.10.1/asm-util-9.10.1.jar"
+              }
+            },
+            {
+              "id": "net.fabricmc:sponge-mixin:0.17.5+mixin.0.8.7",
+              "name": "Fabric (sponge-mixin)",
+              "type": "Library",
+              "artifact": {
+                "size": 1551593,
+                "MD5": "5fd69fb11801c52d88a854ffe05eb839",
+                "url": "https://github.com/mchdistro/DiamondCity2/raw/main/repo/lib/net/fabricmc/sponge-mixin/0.17.5+mixin.0.8.7/sponge-mixin-0.17.5+mixin.0.8.7.jar"
+              }
+            },
+            {
+              "id": "net.fabricmc:intermediary:1.21.4",
+              "name": "Fabric (intermediary)",
+              "type": "Library",
+              "artifact": {
+                "size": 701826,
+                "MD5": "d0f4187a62328d4a95f3428434efbd48",
+                "url": "https://github.com/mchdistro/DiamondCity2/raw/main/repo/lib/net/fabricmc/intermediary/1.21.4/intermediary-1.21.4.jar"
+              }
+            }
+          ]
+        },
+        {
+          "id": "generated.fabricmod:fabric-api:0.119.4+1.21.4@jar",
+          "name": "Fabric API",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 2149128,
+            "url": "https://github.com/mchdistro/DiamondCity2/raw/main/servers/DiamondCity2-1.21.4/fabricmods/required/fabric-api-0.119.4+1.21.4.jar",
+            "MD5": "128a8d042180e7c92567342e21a21a6d"
+          }
+        },
+        {
+          "id": "generated.fabricmod:iris:1.8.8+mc1.21.4@jar",
+          "name": "Iris",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 2682702,
+            "url": "https://github.com/mchdistro/DiamondCity2/raw/main/servers/DiamondCity2-1.21.4/fabricmods/required/iris-fabric-1.8.8+mc1.21.4.jar",
+            "MD5": "59d373e4874efbcb8fb426bdefa588d9"
+          }
+        },
+        {
+          "id": "journeymap:journeymap:1.21.4-6.0.0-beta.47@jar",
+          "name": "Journeymap",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 3514384,
+            "url": "https://github.com/mchdistro/DiamondCity2/raw/main/servers/DiamondCity2-1.21.4/fabricmods/required/journeymap-fabric-1.21.4-6.0.0-beta.47.jar",
+            "MD5": "3893e727701bc66b4f3dbd80a434282d"
+          }
+        },
+        {
+          "id": "com.hyfata.najoan:koreanpatch:1.9.5+mc1.21.3@jar",
+          "name": "Korean Patch",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 595769,
+            "url": "https://github.com/mchdistro/DiamondCity2/raw/main/servers/DiamondCity2-1.21.4/fabricmods/required/koreanpatch-fabric-1.9.5+mc1.21.3.jar",
+            "MD5": "f5c52ca25f04821fd25a205fa870e1bf"
+          }
+        },
+        {
+          "id": "su.plo.voice:plasmovoice:2.1.6@jar",
+          "name": "Plasmo Voice",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 12217819,
+            "url": "https://github.com/mchdistro/DiamondCity2/raw/main/servers/DiamondCity2-1.21.4/fabricmods/required/plasmovoice-fabric-1.21.4-2.1.6.jar",
+            "MD5": "697c58299b7addd59f99ff5a1f873002"
+          }
+        },
+        {
+          "id": "net.caffeinemc.mods:sodium:0.6.13+mc1.21.4@jar",
+          "name": "Sodium",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 1306799,
+            "url": "https://github.com/mchdistro/DiamondCity2/raw/main/servers/DiamondCity2-1.21.4/fabricmods/required/sodium-fabric-0.6.13+mc1.21.4.jar",
+            "MD5": "28922a78d1876ee062e3265f10abcc46"
+          }
+        },
+        {
+          "id": "net.wimods.zoom:wi_zoom:1.7-MC1.21.4@jar",
+          "name": "WI Zoom",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 150902,
+            "url": "https://github.com/mchdistro/DiamondCity2/raw/main/servers/DiamondCity2-1.21.4/fabricmods/required/WI-Zoom-1.7-MC1.21.4.jar",
+            "MD5": "824d4b7981f8258b77186e4c0402f4db"
+          }
+        },
+        {
+          "id": "iris.properties",
+          "name": "iris.properties",
+          "type": "File",
+          "artifact": {
+            "size": 340,
+            "url": "https://github.com/mchdistro/DiamondCity2/raw/main/servers/DiamondCity2-1.21.4/files/config/iris.properties",
+            "path": "config/iris.properties"
+          }
+        },
+        {
+          "id": "client.toml",
+          "name": "client.toml",
+          "type": "File",
+          "artifact": {
+            "size": 1402,
+            "url": "https://github.com/mchdistro/DiamondCity2/raw/main/servers/DiamondCity2-1.21.4/files/config/plasmovoice/client.toml",
+            "path": "config/plasmovoice/client.toml"
+          }
+        },
+        {
+          "id": "journeymap.core.config",
+          "name": "journeymap.core.config",
+          "type": "File",
+          "artifact": {
+            "size": 2776,
+            "url": "https://github.com/mchdistro/DiamondCity2/raw/main/servers/DiamondCity2-1.21.4/files/journeymap/config/6.0/journeymap.core.config",
+            "path": "journeymap/config/6.0/journeymap.core.config"
+          }
+        },
+        {
+          "id": "journeymap.fullmap.config",
+          "name": "journeymap.fullmap.config",
+          "type": "File",
+          "artifact": {
+            "size": 1347,
+            "url": "https://github.com/mchdistro/DiamondCity2/raw/main/servers/DiamondCity2-1.21.4/files/journeymap/config/6.0/journeymap.fullmap.config",
+            "path": "journeymap/config/6.0/journeymap.fullmap.config"
+          }
+        },
+        {
+          "id": "journeymap.minimap.config",
+          "name": "journeymap.minimap.config",
+          "type": "File",
+          "artifact": {
+            "size": 2384,
+            "url": "https://github.com/mchdistro/DiamondCity2/raw/main/servers/DiamondCity2-1.21.4/files/journeymap/config/6.0/journeymap.minimap.config",
+            "path": "journeymap/config/6.0/journeymap.minimap.config"
+          }
+        },
+        {
+          "id": "journeymap.minimap2.config",
+          "name": "journeymap.minimap2.config",
+          "type": "File",
+          "artifact": {
+            "size": 2400,
+            "url": "https://github.com/mchdistro/DiamondCity2/raw/main/servers/DiamondCity2-1.21.4/files/journeymap/config/6.0/journeymap.minimap2.config",
+            "path": "journeymap/config/6.0/journeymap.minimap2.config"
+          }
+        },
+        {
+          "id": "journeymap.rendering.config",
+          "name": "journeymap.rendering.config",
+          "type": "File",
+          "artifact": {
+            "size": 687,
+            "url": "https://github.com/mchdistro/DiamondCity2/raw/main/servers/DiamondCity2-1.21.4/files/journeymap/config/6.0/journeymap.rendering.config",
+            "path": "journeymap/config/6.0/journeymap.rendering.config"
+          }
+        },
+        {
+          "id": "journeymap.topo.config",
+          "name": "journeymap.topo.config",
+          "type": "File",
+          "artifact": {
+            "size": 978,
+            "url": "https://github.com/mchdistro/DiamondCity2/raw/main/servers/DiamondCity2-1.21.4/files/journeymap/config/6.0/journeymap.topo.config",
+            "path": "journeymap/config/6.0/journeymap.topo.config"
+          }
+        },
+        {
+          "id": "journeymap.waypoint.config",
+          "name": "journeymap.waypoint.config",
+          "type": "File",
+          "artifact": {
+            "size": 1273,
+            "url": "https://github.com/mchdistro/DiamondCity2/raw/main/servers/DiamondCity2-1.21.4/files/journeymap/config/6.0/journeymap.waypoint.config",
+            "path": "journeymap/config/6.0/journeymap.waypoint.config"
+          }
+        },
+        {
+          "id": "journeymap.webmap.config",
+          "name": "journeymap.webmap.config",
+          "type": "File",
+          "artifact": {
+            "size": 166,
+            "url": "https://github.com/mchdistro/DiamondCity2/raw/main/servers/DiamondCity2-1.21.4/files/journeymap/config/6.0/journeymap.webmap.config",
+            "path": "journeymap/config/6.0/journeymap.webmap.config"
+          }
+        },
+        {
+          "id": "options.txt",
+          "name": "options.txt",
+          "type": "File",
+          "artifact": {
+            "size": 5403,
+            "url": "https://github.com/mchdistro/DiamondCity2/raw/main/servers/DiamondCity2-1.21.4/files/options.txt",
+            "path": "options.txt"
+          }
+        },
+        {
+          "id": "generated.zip",
+          "name": "generated.zip",
+          "type": "File",
+          "artifact": {
+            "size": 2166857,
+            "url": "https://github.com/mchdistro/DiamondCity2/raw/main/servers/DiamondCity2-1.21.4/files/resourcepacks/generated.zip",
+            "MD5": "8e729f29ce10f1c33b34bf09d44ff71d",
+            "path": "resourcepacks/generated.zip"
+          }
+        },
+        {
+          "id": "VanillaTweaks_r165418_MC1.21.x.zip",
+          "name": "VanillaTweaks_r165418_MC1.21.x.zip",
+          "type": "File",
+          "artifact": {
+            "size": 111449,
+            "url": "https://github.com/mchdistro/DiamondCity2/raw/main/servers/DiamondCity2-1.21.4/files/resourcepacks/VanillaTweaks_r165418_MC1.21.x.zip",
+            "MD5": "4dd004f033a08763e44dd44ed91932a6",
+            "path": "resourcepacks/VanillaTweaks_r165418_MC1.21.x.zip"
+          }
+        },
+        {
+          "id": "Visible Ores2.14.zip",
+          "name": "Visible Ores2.14.zip",
+          "type": "File",
+          "artifact": {
+            "size": 904233,
+            "url": "https://github.com/mchdistro/DiamondCity2/raw/main/servers/DiamondCity2-1.21.4/files/resourcepacks/Visible%20Ores2.14.zip",
+            "MD5": "d6e65411cd7034566c68ce36c7d66cb4",
+            "path": "resourcepacks/Visible Ores2.14.zip"
+          }
+        },
+        {
+          "id": "1_(저사양)MakeUp-UltraFast-9.3h.zip",
+          "name": "1_(저사양)MakeUp-UltraFast-9.3h.zip",
+          "type": "File",
+          "artifact": {
+            "size": 402680,
+            "url": "https://github.com/mchdistro/DiamondCity2/raw/main/servers/DiamondCity2-1.21.4/files/shaderpacks/1_(%EC%A0%80%EC%82%AC%EC%96%91)MakeUp-UltraFast-9.3h.zip",
+            "MD5": "230150ebf7005afb032934f6779ae46b",
+            "path": "shaderpacks/1_(저사양)MakeUp-UltraFast-9.3h.zip"
+          }
+        },
+        {
+          "id": "1_(저사양)MakeUp-UltraFast-9.3h.zip.txt",
+          "name": "1_(저사양)MakeUp-UltraFast-9.3h.zip.txt",
+          "type": "File",
+          "artifact": {
+            "size": 100,
+            "url": "https://github.com/mchdistro/DiamondCity2/raw/main/servers/DiamondCity2-1.21.4/files/shaderpacks/1_(%EC%A0%80%EC%82%AC%EC%96%91)MakeUp-UltraFast-9.3h.zip.txt",
+            "path": "shaderpacks/1_(저사양)MakeUp-UltraFast-9.3h.zip.txt"
+          }
+        },
+        {
+          "id": "2_(중간사양)ComplementaryUnbound_r5.6.1.zip",
+          "name": "2_(중간사양)ComplementaryUnbound_r5.6.1.zip",
+          "type": "File",
+          "artifact": {
+            "size": 522973,
+            "url": "https://github.com/mchdistro/DiamondCity2/raw/main/servers/DiamondCity2-1.21.4/files/shaderpacks/2_(%EC%A4%91%EA%B0%84%EC%82%AC%EC%96%91)ComplementaryUnbound_r5.6.1.zip",
+            "MD5": "b535d194c7115b360860e226c65ae3f2",
+            "path": "shaderpacks/2_(중간사양)ComplementaryUnbound_r5.6.1.zip"
+          }
+        },
+        {
+          "id": "2_(중간사양)ComplementaryUnbound_r5.6.1.zip.txt",
+          "name": "2_(중간사양)ComplementaryUnbound_r5.6.1.zip.txt",
+          "type": "File",
+          "artifact": {
+            "size": 161,
+            "url": "https://github.com/mchdistro/DiamondCity2/raw/main/servers/DiamondCity2-1.21.4/files/shaderpacks/2_(%EC%A4%91%EA%B0%84%EC%82%AC%EC%96%91)ComplementaryUnbound_r5.6.1.zip.txt",
+            "path": "shaderpacks/2_(중간사양)ComplementaryUnbound_r5.6.1.zip.txt"
+          }
+        },
+        {
+          "id": "3_(고사양)BSL_v8.4.zip",
+          "name": "3_(고사양)BSL_v8.4.zip",
+          "type": "File",
+          "artifact": {
+            "size": 1125052,
+            "url": "https://github.com/mchdistro/DiamondCity2/raw/main/servers/DiamondCity2-1.21.4/files/shaderpacks/3_(%EA%B3%A0%EC%82%AC%EC%96%91)BSL_v8.4.zip",
+            "MD5": "67b0a2d855e91f3578af7a4336e537f0",
+            "path": "shaderpacks/3_(고사양)BSL_v8.4.zip"
+          }
+        },
+        {
+          "id": "4_(초 고사양)SEUS PTGI HRR 3.zip",
+          "name": "4_(초 고사양)SEUS PTGI HRR 3.zip",
+          "type": "File",
+          "artifact": {
+            "size": 4411879,
+            "url": "https://github.com/mchdistro/DiamondCity2/raw/main/servers/DiamondCity2-1.21.4/files/shaderpacks/4_(%EC%B4%88%20%EA%B3%A0%EC%82%AC%EC%96%91)SEUS%20PTGI%20HRR%203.zip",
+            "MD5": "9eb234d412b057766290d9f3b3a51af3",
+            "path": "shaderpacks/4_(초 고사양)SEUS PTGI HRR 3.zip"
+          }
+        },
+        {
+          "id": "photon_v1.3a.zip",
+          "name": "photon_v1.3a.zip",
+          "type": "File",
+          "artifact": {
+            "size": 3800983,
+            "url": "https://github.com/mchdistro/DiamondCity2/raw/main/servers/DiamondCity2-1.21.4/files/shaderpacks/photon_v1.3a.zip",
+            "MD5": "4e640bae9d5a74512ed2f95b7e47ead8",
+            "path": "shaderpacks/photon_v1.3a.zip"
+          }
+        }
+      ]
+    }
+  ]
+}
