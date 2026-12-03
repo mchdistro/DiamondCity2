@@ -51,7 +51,7 @@ damageTiltStrength:1.0
 highContrast:false
 highContrastBlockOutline:false
 narratorHotkey:true
-resourcePacks:["vanilla","fabric","file/Visible Ores2.14.zip","file/VanillaTweaks_r165418_MC1.21.x.zip","file/generated.zip"]
+resourcePacks:["vanilla","fabric","file/Visible Ores2.14.zip","file/VanillaTweaks_r165418_MC1.21.x.zip"]
 incompatibleResourcePacks:["koreanpatch","file/Visible Ores2.14.zip"]
 lastServer:
 lang:ko_kr
